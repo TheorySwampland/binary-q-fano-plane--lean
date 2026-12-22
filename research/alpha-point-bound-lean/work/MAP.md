@@ -9,11 +9,11 @@
 | 数学含义 | 依据 | Lean 接口 |
 | --- | --- | --- |
 | 完整设计的三条公理 | [PaperLib 原定义](../input/paperlib/SubspaceDesign.lean#L94) | [Submodule.IsSubspaceDesign](../output/AlphaPointBound/PaperLib.lean) 取参数 `2 7 3 1` |
-| 过点取商 | [Kiermaier 原文](../input/source/input/arxiv-2105.00365v1/source/fano_alpha_point.tex#L238) | [derived、pt](../output/AlphaPointBound/Definition.lean) |
+| 过点取商 | [Kiermaier 原文](../input/source/input/arxiv-2105.00365v1/README.md) | [derived、pt](../output/AlphaPointBound/Definition.lean) |
 | 线 spread 的维数、两两不交与覆盖 | [PaperLib](../input/paperlib/Spread.lean#L90) | [Projectivization.IsSpread 2](../output/AlphaPointBound/PaperLib.lean)、[Design.derived_spread](../output/AlphaPointBound/Geometry.lean) |
-| geometric 与 α 的定义 | [Kiermaier](../input/source/input/arxiv-2105.00365v1/source/fano_alpha_point.tex#L262) | [Geometric、IsAlpha、alphas](../output/AlphaPointBound/Definition.lean) |
+| geometric 与 α 的定义 | [Kiermaier](../input/source/input/arxiv-2105.00365v1/README.md) | [Geometric、IsAlpha、alphas](../output/AlphaPointBound/Definition.lean) |
 | 正规截面 | 完整设计的唯一覆盖与关联计数 | [Design.toSection](../output/AlphaPointBound/Section.lean) 构造上游 [Kurz42.Section](../output/D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/SectionGeometry.lean) |
-| 两块之和与截面焦点 | [Kiermaier](../input/source/input/arxiv-2105.00365v1/source/fano_alpha_point.tex#L389) | [IsAlpha.beta、IsAlpha.focal](../output/AlphaPointBound/Focus.lean) |
+| 两块之和与截面焦点 | [Kiermaier](../input/source/input/arxiv-2105.00365v1/README.md) | [IsAlpha.beta、IsAlpha.focal](../output/AlphaPointBound/Focus.lean) |
 | 非 α 点是全部非零点中的补集 | 二元七维共有 127 点 | [nonAlphas、alpha_partition](../output/AlphaPointBound/Bound35.lean) |
 
 `Geometric` 只在第二个合取项写覆盖，分割的唯一性与线的维数已由第一个合取项 `IsSpread 2` 保证。焦点是截面内某个五维空间的五个内部块的公共非零点。全局 α 点在每个含它的截面中都是焦点。全局计数只用这一个方向。[总入口](../output/AlphaPointBound.lean)中的 `Design.alpha_iff_all_focal` 反向要求同一点在所有过它的截面中都是焦点。即使把一个截面的焦点集全部给出，也不能直接把每个焦点认作全局 α 点。

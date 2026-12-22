@@ -2,7 +2,7 @@
 
 **待形式化的数学短证。** 假设完整二元 $S_2(2,3,7)$ 中有 21 个 α 点组成集合 $X$，且 $X$ 不张成七维环境。下文给出矛盾。它只处理非张成分支。截面、焦点和 β 平面的定义见[关联证明](../work/INCIDENCE.md)。
 
-[原仓固定版本](https://github.com/ACACIA0047/binary-q-fano-plane/tree/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work)的 [alpha-hyperplane-pencil](../input/source/work/alpha-hyperplane-pencil.md)、[alpha-pencil-common-radical](../input/source/work/alpha-pencil-common-radical.md) 给出三截面约束，[nonspanning-refinement](../input/source/work/nonspanning-refinement.md)、[nonspanning-boundary-structure](../input/source/work/nonspanning-boundary-structure.md)、[nonspanning-nineteen](../input/source/work/nonspanning-nineteen.md) 给出正交支持、单缺点及截线计数。其中前两篇原讨论全局 29 点的反设，此处只取共同根点的思路，并在新前提下重新推导。后三篇对一般非张成焦点集给出更强的手稿界，未在本单元导入为前提。本稿在 21 点饱和时利用三个截面全都来自同一设计，并以固定四点和为零的论证简化全各向同性分支。
+[原仓固定版本](https://github.com/TheorySwampland/binary-q-fano-plane/tree/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work)的 [alpha-hyperplane-pencil](../input/source/work/alpha-hyperplane-pencil.md)、[alpha-pencil-common-radical](../input/source/work/alpha-pencil-common-radical.md) 给出三截面约束，[nonspanning-refinement](../input/source/work/nonspanning-refinement.md)、[nonspanning-boundary-structure](../input/source/work/nonspanning-boundary-structure.md)、[nonspanning-nineteen](../input/source/work/nonspanning-nineteen.md) 给出正交支持、单缺点及截线计数。其中前两篇原讨论全局 29 点的反设，此处只取共同根点的思路，并在新前提下重新推导。后三篇对一般非张成焦点集给出更强的手稿界，未在本单元导入为前提。本稿在 21 点饱和时利用三个截面全都来自同一设计，并以固定四点和为零的论证简化全各向同性分支。
 
 ## 五维空间必为 β 平面
 
