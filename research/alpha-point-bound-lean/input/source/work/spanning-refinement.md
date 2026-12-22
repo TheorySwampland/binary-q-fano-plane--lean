@@ -8,7 +8,7 @@
 \boxed{|T|\le18.}
 \]
 
-证明只使用已经建立的辛型延拓与焦点计数，再对十九点等号作坐标分析。新增论证不依赖 SAT 或额外有限分类；[轻量枚举程序](spanning_equality.py) 与 [枚举记录](data/spanning-equality.json) 仅为独立旁证。本文没有检索互联网研究文献，也没有解决二元 \(q\)-Fano plane 的存在性问题。
+证明只使用已经建立的辛型延拓与焦点计数，再对十九点等号作坐标分析。新增论证不依赖 SAT 或额外有限分类；[轻量枚举程序](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/spanning_equality.py) 与 [枚举记录](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/data/spanning-equality.json) 仅为独立旁证。本文没有检索互联网研究文献，也没有解决二元 \(q\)-Fano plane 的存在性问题。
 
 ## 十九点等号的后果
 
@@ -327,6 +327,6 @@ C=S\oplus\langle p\rangle
 
 局部补足的矩阵条件及仿射指示函数闭合分别由两条独立推导获得；“非各向同性块先避开 \(J\)，再迫使实际七个完整星”的桥，以及最后的全奇异线覆盖矛盾，均由独立子任务逐步复核。证明明确保留了潜在完整星与实际完整星的区别。
 
-旁证 [spanning_equality.py](spanning_equality.py) 另外枚举七条 \(J\) 线各两种扩张的 \(128\) 个选择。潜在完整星点数的直方图为 \(\{0:8,3:56,4:56,7:8\}\)，与式 (6) 相符。程序还分别检查全部八个潜在七星配置中的实际五星、六星子集，验证所有满足 radical 度三及各向同性线冲突约束的非各向同性候选均避开 \(J\)；七星情形的候选度计数则复现最后的矛盾。主证明没有将这些枚举结果用作前提。
+旁证 [spanning_equality.py](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/spanning_equality.py) 另外枚举七条 \(J\) 线各两种扩张的 \(128\) 个选择。潜在完整星点数的直方图为 \(\{0:8,3:56,4:56,7:8\}\)，与式 (6) 相符。程序还分别检查全部八个潜在七星配置中的实际五星、六星子集，验证所有满足 radical 度三及各向同性线冲突约束的非各向同性候选均避开 \(J\)；七星情形的候选度计数则复现最后的矛盾。主证明没有将这些枚举结果用作前提。
 
 本定理只将张成分支的十九点界加强为十八点，未排除更小的张成焦点集。非张成分支的二十三点界见 [非张成焦点界的细化](nonspanning-refinement.md)。两者都只是完整设计的局部必要条件，没有给出或排除全部 \(381\) 个块的全局兼容性。

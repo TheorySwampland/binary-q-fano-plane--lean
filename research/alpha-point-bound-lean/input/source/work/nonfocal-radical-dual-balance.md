@@ -279,7 +279,7 @@ a\ge7+2f\ge17,
 
 ## 三超平面应用的边界
 
-在[共同根点实际五块星](alpha-pencil-saturated-star.md)的前提下，完整设计有二十九个全局 alpha 点，五维 \(W\) 恰含十一个且不是 beta；若四个共同各向同性原像已经选中，则 \(W\) 有唯一避开共同根点 \(r\) 的实际块 \(D\)。经过 \(W\) 的每个六维截面 \(H_i\) 另有唯一经过 \(r\) 而不包含于 \(W\) 的块 \(B_i\)，两者都是非焦点根 NI 块。
+在[共同根点实际五块星](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/alpha-pencil-saturated-star.md)的前提下，完整设计有二十九个全局 alpha 点，五维 \(W\) 恰含十一个且不是 beta；若四个共同各向同性原像已经选中，则 \(W\) 有唯一避开共同根点 \(r\) 的实际块 \(D\)。经过 \(W\) 的每个六维截面 \(H_i\) 另有唯一经过 \(r\) 而不包含于 \(W\) 的块 \(B_i\)，两者都是非焦点根 NI 块。
 
 若某个截面恰满足 \(z_i=2\)，它的非焦点根块族就恰为
 \(\{D,B_i\}\)。式 (8) 因而强迫

@@ -49,7 +49,7 @@ f\le7.
 \tag{3}
 \]
 
-证明如下。若两个度五点 \(p,q\) 不正交，则 \(L=\langle p,q\rangle\) 是非退化二维空间，\(L^\perp\) 是辛四维空间。五个过 \(p\) 的各向同性块与 \(L^\perp\) 的交线构成一个各向同性 full spread；五个过 \(q\) 的块同样给出另一个 full spread。两个线集没有公共线，否则两个原块就共享二维空间。这与辛四维空间中任意两个各向同性 full spreads 恰交一线矛盾。该四维事实已有 [完整六-spread 列表](source-structure.md#十五线证书) 及两个独立枚举验证。因此 \(F\) 两两正交，其张成空间全各向同性，维数至多三，非零点数至多七。
+证明如下。若两个度五点 \(p,q\) 不正交，则 \(L=\langle p,q\rangle\) 是非退化二维空间，\(L^\perp\) 是辛四维空间。五个过 \(p\) 的各向同性块与 \(L^\perp\) 的交线构成一个各向同性 full spread；五个过 \(q\) 的块同样给出另一个 full spread。两个线集没有公共线，否则两个原块就共享二维空间。这与辛四维空间中任意两个各向同性 full spreads 恰交一线矛盾。该四维事实已有 [完整六-spread 列表](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/source-structure.md#十五线证书) 及两个独立枚举验证。因此 \(F\) 两两正交，其张成空间全各向同性，维数至多三，非零点数至多七。
 
 度五点恰是非各向同性块度为零的焦点。确实，若一点的五个块全部各向同性，它们均包含在 \(p^\perp\) 中，故 \(p\) 是焦点；反向由每点总块度为五直接成立。
 

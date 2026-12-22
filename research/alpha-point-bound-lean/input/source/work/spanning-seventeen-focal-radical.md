@@ -14,7 +14,7 @@
 |T|=17.
 \]
 
-冻结的[非张成十七点排除](nonspanning-seventeen-nonbeta-obstruction.md#合并后的非张成界与范围)已经给出非张成焦点至多十六，所以 \(T\) 必张成 \(H\)。由[部分极性延拓](polarity-extension.md)，关联交替型 \(\omega\) 唯一且非退化，并与每个焦点的五块星相容。
+冻结的[非张成十七点排除](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/nonspanning-seventeen-nonbeta-obstruction.md#合并后的非张成界与范围)已经给出非张成焦点至多十六，所以 \(T\) 必张成 \(H\)。由[部分极性延拓](polarity-extension.md)，关联交替型 \(\omega\) 唯一且非退化，并与每个焦点的五块星相容。
 
 记各向同性、非各向同性块数为 \(a,b\)。令 \(F\subseteq T\) 为五个过点块全部各向同性的焦点集，\(f=|F|\)；令 \(t\) 为非各向同性块度四的焦点数，\(z\) 为 radical 不是焦点的非各向同性块数。\(z\) 始终按块计数，不是互异根点数。
 
@@ -190,7 +190,7 @@ z_i=0\qquad(i=1,2,3).
 \tag{13}
 \]
 
-再反设 \(W\) 非 beta。冻结的[十一点饱和截面共同根星](alpha-pencil-saturated-star.md)给出：三个局部型在 \(W\) 上具有共同根 \(r\)，有 \(k\in\{3,4\}\) 个共同各向同性三维原像成为实际内部块。\(W\) 内其余 \(5-k\) 个块，以及每个 \(H_i\) 内另外 \(5-k\) 个经过 \(r\) 而不包含于 \(W\) 的块，都是 radical 为非焦点的非各向同性块。两组实际块互不重复，故
+再反设 \(W\) 非 beta。冻结的[十一点饱和截面共同根星](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/alpha-pencil-saturated-star.md)给出：三个局部型在 \(W\) 上具有共同根 \(r\)，有 \(k\in\{3,4\}\) 个共同各向同性三维原像成为实际内部块。\(W\) 内其余 \(5-k\) 个块，以及每个 \(H_i\) 内另外 \(5-k\) 个经过 \(r\) 而不包含于 \(W\) 的块，都是 radical 为非焦点的非各向同性块。两组实际块互不重复，故
 
 \[
 z_i\ge2(5-k)>0.

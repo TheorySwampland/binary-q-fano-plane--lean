@@ -240,7 +240,7 @@ Q(x)+Q(y)+Q(x+y)=\omega(x,y),
 
 每条已选各向同性线的三点 \(Q\) 值之和为零，所以余下那条线也是各向同性。剩余点已经确定，故补足唯一。
 
-四维辛空间恰有六个各向同性 full spreads；任意两个恰交一线，每条各向同性线恰位于其中两个。所需证据见 [十五线证书](source-structure.md#十五线证书)：按那里列出的十五条线编号，六个 spreads 为
+四维辛空间恰有六个各向同性 full spreads；任意两个恰交一线，每条各向同性线恰位于其中两个。所需证据见 [十五线证书](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/source-structure.md#十五线证书)：按那里列出的十五条线编号，六个 spreads 为
 
 \[
 \begin{aligned}
@@ -250,7 +250,7 @@ Q(x)+Q(y)+Q(x+y)=\omega(x,y),
 \end{aligned}
 \]
 
-该列表的完整性已通过对十五条各向同性线的全部 \(\binom{15}{5}=3003\) 个五线子集逐个检验确认，并由 [spread_obstruction.py](spread_obstruction.py) 的不同完整枚举复核。每个编号在表中出现两次，所以三个 full spreads 不可能共有同一条线。
+该列表的完整性已通过对十五条各向同性线的全部 \(\binom{15}{5}=3003\) 个五线子集逐个检验确认，并由 [spread_obstruction.py](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/spread_obstruction.py) 的不同完整枚举复核。每个编号在表中出现两次，所以三个 full spreads 不可能共有同一条线。
 
 现在证明引理。若某个 partial spread 至多含三线，则另外两个不可能都含五线，因为任意两个 full spreads 有公共线。因此总数至多为 \(3+4+5=12\)。若三个 partial spreads 均至少含四线，则它们分别补足为三个不同 full spreads。这三个 full spreads 的两两交线互不相同，且没有三重公共线，故其并集恰含 \(15-3=12\) 条线。原来三个 partial spreads 两两无线重复，故总线数至多十二。证毕。
 
@@ -367,7 +367,7 @@ s_p\le2.
 
 本文的重要理论链由有限模型智能体提出并交由独立路线智能体与研究负责人复核。主定理的有限计算依赖只限于四维辛空间的六个 full spreads 的完整列表；矩量恒等式、延拓、局部缺陷界、六维上界及等号分析均给出了可逐步检查的证明。
 
-另一个独立旁证见 [star_count_probe.py](star_count_probe.py) 与 [star-count-25.json](data/star-count-25.json)：直接对全部 \(135\) 个 Lagrangian 平面建立线冲突约束，要求至少二十五个点具有五块完整星，不施加块总数限制或对称性约化。求解结果为 UNSAT，并已通过 DRAT 独立检查。该证书仅作旁证，本文的 \(|F_5|\le7\) 证明更强，也不依赖 SAT。
+另一个独立旁证见 [star_count_probe.py](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/star_count_probe.py) 与 [star-count-25.json](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/data/star-count-25.json)：直接对全部 \(135\) 个 Lagrangian 平面建立线冲突约束，要求至少二十五个点具有五块完整星，不施加块总数限制或对称性约化。求解结果为 UNSAT，并已通过 DRAT 独立检查。该证书仅作旁证，本文的 \(|F_5|\le7\) 证明更强，也不依赖 SAT。
 
 从仓库根目录复现这个有界旁证：
 

@@ -23,7 +23,7 @@ S=X\cap W,
 \tag{1}
 \]
 
-由 [三超平面限制型](alpha-hyperplane-pencil.md) 及 [独立根点的八点边界](alpha-pencil-radical-boundary.md)，三个截面有唯一局部交替型 \(\omega_i\)，其限制
+由 [三超平面限制型](alpha-hyperplane-pencil.md) 及 [独立根点的八点边界](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/alpha-pencil-radical-boundary.md)，三个截面有唯一局部交替型 \(\omega_i\)，其限制
 
 \[
 A_i=\omega_i|_{W\times W}
@@ -97,7 +97,7 @@ R_j=\pi^{-1}(L_j)\qquad(1\le j\le5).
 7=3k_0+(5-k_0)
 \]
 
-恰包含一条完整 spread 线。正如 [内部度证明](alpha-pencil-radical-boundary.md#non-beta-空间中的-alpha-点内部度)，这说明 \(p\) 恰有一个实际 \(W\) 内部块 \(D_p\)。此处不要求 \(W\) 非 beta；非零限制协向量已经提供了所需的 \(\beta_{H_i}(p)\ne W\)。
+恰包含一条完整 spread 线。正如 [内部度证明](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/alpha-pencil-radical-boundary.md#non-beta-空间中的-alpha-点内部度)，这说明 \(p\) 恰有一个实际 \(W\) 内部块 \(D_p\)。此处不要求 \(W\) 非 beta；非零限制协向量已经提供了所需的 \(\beta_{H_i}(p)\ne W\)。
 
 对每个 \(i\)，焦点性质都使 \(D_p\subseteq\ker A_i(p,\cdot)\)。式 (4) 遂给出 \(D_p\subseteq R_j\)，两者都三维，所以
 

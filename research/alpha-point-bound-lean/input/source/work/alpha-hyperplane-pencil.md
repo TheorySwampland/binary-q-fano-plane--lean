@@ -12,7 +12,7 @@
 |X|=29.
 \]
 
-对每个六维超平面 \(H\)，记其全部局部焦点为 \(T_H\)，并置 \(m_H=|X\cap H|\)。已证的 [十七点截面界](alpha-seventeen-bound.md) 和 [二十九点取等结构](alpha-twenty-nine-boundary.md) 给出
+对每个六维超平面 \(H\)，记其全部局部焦点为 \(T_H\)，并置 \(m_H=|X\cap H|\)。已证的 [十七点截面界](alpha-seventeen-bound.md) 和 [二十九点取等结构](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/alpha-twenty-nine-boundary.md) 给出
 
 \[
 X\cap H\subseteq T_H,

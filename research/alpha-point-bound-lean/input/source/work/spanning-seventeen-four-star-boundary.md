@@ -14,7 +14,7 @@
 |T|=17.
 \]
 
-冻结的[非张成十七点排除](nonspanning-seventeen-nonbeta-obstruction.md#合并后的非张成界与范围)保证 \(T\) 张成 \(H\)；[部分极性延拓](polarity-extension.md)给出唯一非退化相容交替型 \(\omega\)。焦点的五块恰覆盖其正交超平面，非各向同性块中的焦点只能是该块的唯一非零 radical。
+冻结的[非张成十七点排除](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/nonspanning-seventeen-nonbeta-obstruction.md#合并后的非张成界与范围)保证 \(T\) 张成 \(H\)；[部分极性延拓](polarity-extension.md)给出唯一非退化相容交替型 \(\omega\)。焦点的五块恰覆盖其正交超平面，非各向同性块中的焦点只能是该块的唯一非零 radical。
 
 记各向同性、非各向同性块数为 \(a,b\)。令 \(F\subseteq T\) 为五个过点块全部各向同性的焦点集，\(f=|F|\)；令 \(t\) 为非各向同性块度四的焦点数，\(z\) 为 radical 不是焦点的非各向同性块数。其余 \(17-f-t\) 个焦点的非各向同性块度为二，以下称为普通焦点。
 

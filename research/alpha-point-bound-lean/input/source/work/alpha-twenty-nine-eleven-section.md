@@ -28,7 +28,7 @@ V=\mathbb F_2^7,
 \tag{2}
 \]
 
-反设所有五维空间都不取等。冻结的[最小字 circuit 归约](alpha-twenty-nine-minimum-circuit.md)给出以下输入。
+反设所有五维空间都不取等。冻结的[最小字 circuit 归约](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/alpha-twenty-nine-minimum-circuit.md)给出以下输入。
 
 * \(X\) 的评价码 \(C\) 是 projective \([29,7,12]\) 码，即二十九个生成列互异且非零。
 * 最小字集合 \(K=\{c\in C:\operatorname{wt}(c)=12\}\) 不含三个字 \(x,y,x+y\)。
@@ -43,7 +43,7 @@ V=\mathbb F_2^7,
 =11.
 \]
 
-已冻结的[二十五支撑排除](alpha-twenty-nine-twenty-five-obstruction.md)排除了第四项的二十五支撑形态。因此在当前反设下，可以取
+已冻结的[二十五支撑排除](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/alpha-twenty-nine-twenty-five-obstruction.md)排除了第四项的二十五支撑形态。因此在当前反设下，可以取
 
 \[
 c_1+\cdots+c_5=0,
@@ -505,7 +505,7 @@ X\subseteq\mathbb F_2^7\setminus\{0\},\quad |X|=29,\quad
 
 冻结的[十七焦点截面的根结论](spanning-seventeen-focal-radical.md)已证明：全局二十九 alpha 点假设下，non-beta 五维空间至多含十个 alpha 点。因此这个 \(W\) 必须为 beta。
 
-式 (2) 在此取等，\(W\) 上方三个六维截面各恰含十七个 alpha 点。alpha 点都是对应截面的焦点，而全部焦点至多十七，所以三个截面的焦点集分别恰等于其 alpha 点集。beta 中心在这三个截面中都是焦点，故其中心也是全局 alpha 点；这也与冻结的[non-alpha 中心限制](alpha-twenty-nine-boundary.md#non-alpha-中心的-beta-限制)一致。于是得到必要条件
+式 (2) 在此取等，\(W\) 上方三个六维截面各恰含十七个 alpha 点。alpha 点都是对应截面的焦点，而全部焦点至多十七，所以三个截面的焦点集分别恰等于其 alpha 点集。beta 中心在这三个截面中都是焦点，故其中心也是全局 alpha 点；这也与冻结的[non-alpha 中心限制](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/alpha-twenty-nine-boundary.md#non-alpha-中心的-beta-限制)一致。于是得到必要条件
 
 \[
 \boxed{

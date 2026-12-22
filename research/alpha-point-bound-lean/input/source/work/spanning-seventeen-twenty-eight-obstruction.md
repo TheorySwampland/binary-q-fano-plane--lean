@@ -558,7 +558,7 @@ b\le26,\qquad a\ge19.
 \tag{25}
 \]
 
-这里去掉张成假设使用的是冻结的[非张成焦点至多十六](nonspanning-seventeen-nonbeta-obstruction.md#合并后的非张成界与范围)，它保证恰有十七焦点时必张成。式 (24) 的证明只需要式 (1) 中的 \(z=0\)，来自二十八块的完整星边界；它不依赖一般 \(z=0\) 定理或实际块集的对偶封闭。一般 \(z=0\) 定理仅用于最后跳过二十七这个奇数块数。
+这里去掉张成假设使用的是冻结的[非张成焦点至多十六](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/nonspanning-seventeen-nonbeta-obstruction.md#合并后的非张成界与范围)，它保证恰有十七焦点时必张成。式 (24) 的证明只需要式 (1) 中的 \(z=0\)，来自二十八块的完整星边界；它不依赖一般 \(z=0\) 定理或实际块集的对偶封闭。一般 \(z=0\) 定理仅用于最后跳过二十七这个奇数块数。
 
 本文仍没有排除所有十七焦点配置，也没有证明任何满足式 (25) 的截面存在。统一焦点上界仍为十七，全局 alpha 点上界仍为二十九，完整二元 \(q\)-Fano plane 的存在性仍未判定。
 

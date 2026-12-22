@@ -1,6 +1,6 @@
 # Upstream Lean audit
 
-2026-12-12。对照 [50 道研究题](../STATUS.state.md) 与 [Atlas 题面][atlas]，**在 OpenAI 与 Google DeepMind 发布中，未找到与 #100、#111、#102、#61、#62 完全匹配的 Lean 证明**。两家之外，CH77 已有覆盖全题的 Lean 定理，MB-C、MB-D 共用公开反例。Wilf 的若干分支也已有证明。就新增数学而言，优先保留 #100 与 #111，详见[五题评估](solved-core.md)。
+2026-12-12。对照 [50 道研究题](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/lean/STATUS.state.md) 与 [Atlas 题面][atlas]，**在 OpenAI 与 Google DeepMind 发布中，未找到与 #100、#111、#102、#61、#62 完全匹配的 Lean 证明**。两家之外，CH77 已有覆盖全题的 Lean 定理，MB-C、MB-D 共用公开反例。Wilf 的若干分支也已有证明。就新增数学而言，优先保留 #100 与 #111，详见[五题评估](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/lean/review/solved-core.md)。
 
 ## Duplicate check
 
@@ -32,10 +32,10 @@
 * **#111**　TNLean 的[同时相似定理][sim]可用于归一化后的约化核心。[`ofStarBlocked`][star] 还要求整族任意两项的乘积迹等式、规范相位不等价及相应生成代数的星封闭。题面只给一对输入，允许重复通道。仍要推导约化及四条 Perron 边界恒等式。该版为 Lean `4.37.0-rc2`、[Mathlib `0c200c9b`][tndep]，采用 [Apache-2.0][tnlic]。
 * **#102、#61**　[LegendreBinomial.lean][binom] 的 `aeval_legendre_eq_sum_choose_mul_div` 代入 $x=1+2z$ 后，第 $n$ 项系数 $\binom jn\binom{j+n}n$ 与 #102 的阶乘式一致。[LegendreTriple.lean][triple] 有乘积展开及非负系数。仍须证明两质量可行性及与闭凸包的分离。
 * **#62**　[AnalyticBorelTransform.lean][germ] 对应导数型 Borel 芽。[DirectionalBorel.lean][ray] 给扇区解析及统一指数界下的换角等式。若用后者的 `directionalBorelSum`，其积分带 $1/z$，应将系数移一位、乘回 $z$ 并补常数项。前者使用的 [laplaceTransformDir][lap] 已按导数型归一。各扇区延拓、级数绝对收敛和 Bethe 能量等式仍需证明。OpenAI 的 [O(n) 衰减定理][on]讨论格点关联。
-* **#18、#92、#101**　OpenAI [MonopoleWeitzenbock.lean][mono] 处理四维旋量，缺三维 Bogomolny 模空间及其 $L^2$ 度量。PaperLib 有[分次 Jacobi 等式][lie]，缺相应 ADE 上同调与指定作用。#101 仍缺同一流两端的测度、反项及极限定义。详见[受阻题评估](solved-blocked.md)。
+* **#18、#92、#101**　OpenAI [MonopoleWeitzenbock.lean][mono] 处理四维旋量，缺三维 Bogomolny 模空间及其 $L^2$ 度量。PaperLib 有[分次 Jacobi 等式][lie]，缺相应 ADE 上同调与指定作用。#101 仍缺同一流两端的测度、反项及极限定义。详见[受阻题评估](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/lean/review/solved-blocked.md)。
 * **#1、#28、#32**　OpenAI [`OAI.MinimalVertex.main`][voa] 已以强有理和幺正为前提，结论见[正式范围说明][scope]。DeepMind 另有[幺正全纯 VOA 的有理性][vhol]，两者都未证明有限群不动点的强有理性或字符整除。#28 另有 [Lean_VOA 长度二层][layer]，须核实实结构和符号约定。
 * **#14、#21、#69、#70**　OpenAI [第 282 组][scale]给有额外假设的尺度到共形手稿。[第 270 组][bf]的正能量结论限于 $SU(2)$。[GroundEnergy.lean][ground] 的 `normal_fermion_ground_exact` 以形变玻色势为零为条件，刻画法向费米算子的基态。它不控制完整哈密顿算子的高秩激发态、谱聚点或低温能量系数。
-* **#64、#98**　OpenAI 的 [Heisenberg 热力学极限][dyn] 处理开放盒。PaperLib 的 [Lieb–Robinson 界][lr] 处理开链。适配要核对相互作用、在位场和远端截断，详见[格点评估](partial-lattice.md)。
+* **#64、#98**　OpenAI 的 [Heisenberg 热力学极限][dyn] 处理开放盒。PaperLib 的 [Lieb–Robinson 界][lr] 处理开链。适配要核对相互作用、在位场和远端截断，详见[格点评估](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/lean/review/partial-lattice.md)。
 * **#66、#108**　[杨–米尔斯组接收记录][ym]区分原证明、作者说明和评估。[十月纯 YM][ymold] 和 [十一月含微扰匹配的 YM][ymnew] 均给出四维构造。`YangMills.jointExistence` 与 `YangMills.perturbativeMatching` 未证明质量隙。[`YM.Massive.interacting_six`][qcd] 是四维六味 $SU(3)$，[手征 $SU(5)$][chiral] 也在四维。它们不覆盖二维伴随 QCD 的弦张力。DeepMind [高斯反射正性等价定理][rp] 要求中心高斯和反射不变，#108 需从弱 CFT 公理推出一般高点正性。
 
 ## Provenance

@@ -1,6 +1,6 @@
 # 非张成焦点界的细化
 
-本文把 [非张成焦点集](nonspanning-focus.md) 中的二十五点界进一步加强为：
+本文把 [非张成焦点集](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/nonspanning-focus.md) 中的二十五点界进一步加强为：
 
 \[
 \boxed{T\text{ 不张成 }H\quad\Longrightarrow\quad |T|\le23.}

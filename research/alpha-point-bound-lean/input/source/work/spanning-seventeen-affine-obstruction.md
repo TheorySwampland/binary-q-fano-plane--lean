@@ -10,7 +10,7 @@
 
 设 \(H\) 为六维二元向量空间，\(\mathcal D\) 是四十五个三维块的集合，任意两块交维至多一，每个非零点恰在五块中。反设其全部焦点集 \(T\) 有十七点。
 
-此前[非张成十七点排除](nonspanning-seventeen-nonbeta-obstruction.md#合并后的非张成界与范围)使 \(T\) 张成 \(H\)，其唯一相容交替型 \(\omega\) 非退化。[根全为焦点](spanning-seventeen-focal-radical.md)与[二十八块排除](spanning-seventeen-twenty-eight-obstruction.md)进一步给出 \(z=0\) 及偶数块数界 \(b\le26\)。这里 \(z\) 按块计根不是焦点的非各向同性块；\(a,b\) 分别为各向同性、非各向同性块数。
+此前[非张成十七点排除](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/nonspanning-seventeen-nonbeta-obstruction.md#合并后的非张成界与范围)使 \(T\) 张成 \(H\)，其唯一相容交替型 \(\omega\) 非退化。[根全为焦点](spanning-seventeen-focal-radical.md)与[二十八块排除](spanning-seventeen-twenty-eight-obstruction.md)进一步给出 \(z=0\) 及偶数块数界 \(b\le26\)。这里 \(z\) 按块计根不是焦点的非各向同性块；\(a,b\) 分别为各向同性、非各向同性块数。
 
 令 \(F\) 为五个过点块全部各向同性的焦点集，\(f=|F|\)，令 \(t\) 计非各向同性块度四的焦点。[四星边界](spanning-seventeen-four-star-boundary.md)给出
 

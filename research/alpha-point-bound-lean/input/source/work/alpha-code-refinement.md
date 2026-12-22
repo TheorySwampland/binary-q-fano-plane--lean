@@ -156,7 +156,7 @@ G(7,17)=17+9+5+3+2+1+1=38>35.
 
 ## 有限核验与方法边界
 
-[核验脚本](alpha_code_refinement.py) 只使用 Python 标准库，逐项检查十五个 residual 参数、四个小参数障碍中使用的整数不等式及三个最终重量矩常数。确定性输出见 [alpha-code-refinement-check.json](data/alpha-code-refinement-check.json)。
+[核验脚本](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/alpha_code_refinement.py) 只使用 Python 标准库，逐项检查十五个 residual 参数、四个小参数障碍中使用的整数不等式及三个最终重量矩常数。确定性输出见 [alpha-code-refinement-check.json](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/data/alpha-code-refinement-check.json)。
 
 本轮还用本机已有的 SciPy 做了不到一秒的重量分布可行性试算，没有新增长时间求解。普通 MacWilliams 非负约束本身不能排除三十四列参数：
 

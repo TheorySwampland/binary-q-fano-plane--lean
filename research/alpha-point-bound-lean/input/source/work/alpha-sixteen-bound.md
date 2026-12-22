@@ -68,7 +68,7 @@ S=\{(1,x,y):x,y\in\mathbb F_2^3,\ x\cdot y=1\}.
 \tag{4}
 \]
 
-这是冻结的[alpha 与焦点分布稿](alpha-focal-distribution.md#十八点截面界仍允许三十点)中使用过的二十八点底集。该旧稿曾向它添加两点以讨论十八点截面界；这里直接使用 \(S\)，并完整重给其短证明。
+这是冻结的[alpha 与焦点分布稿](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/alpha-focal-distribution.md#十八点截面界仍允许三十点)中使用过的二十八点底集。该旧稿曾向它添加两点以讨论十八点截面界；这里直接使用 \(S\)，并完整重给其短证明。
 
 每个 \(x\ne0\) 恰对应四个满足 \(x\cdot y=1\) 的 \(y\)，所以
 
@@ -182,7 +182,7 @@ M\le28,
 
 ## beta 总数的法向约束
 
-记 \(B\) 为完整设计中的 beta 五维空间总数。冻结的[焦点与 beta 关联](alpha-focal-distribution.md#beta-flat-的总数)给出精确计数：每个 beta 五维空间的中心唯一，并在上方三个六维截面中各贡献一个焦点；反过来，每个截面焦点唯一确定一个 beta 五维空间。因此
+记 \(B\) 为完整设计中的 beta 五维空间总数。冻结的[焦点与 beta 关联](https://github.com/TheorySwampland/binary-q-fano-plane/blob/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane/work/alpha-focal-distribution.md#beta-flat-的总数)给出精确计数：每个 beta 五维空间的中心唯一，并在上方三个六维截面中各贡献一个焦点；反过来，每个截面焦点唯一确定一个 beta 五维空间。因此
 
 \[
 3B=\sum_Ht_H.
